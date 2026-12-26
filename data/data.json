@@ -338,6 +338,53 @@
                 "Instance"
             ]
         },
+        "AnimationBinding": {
+            "Properties": {
+                "SlotName": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "Archivable": {
+                    "Category": "Behavior",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "Name": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "Sandboxed": {
+                    "Category": "Permissions",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                }
+            },
+            "Tags": [],
+            "Superclass": "Instance",
+            "NestedClasses": [
+                "Instance"
+            ]
+        },
         "AnimationGraphDefinition": {
             "Properties": {
                 "Loop": {
@@ -606,7 +653,7 @@
         "AnimationPlayer": {
             "Properties": {
                 "AnimationContent": {
-                    "Category": "Image",
+                    "Category": "Animation",
                     "MemberType": "Property",
                     "Tags": [],
                     "ValueType": {
@@ -862,6 +909,15 @@
                     }
                 },
                 "Offset": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "StartDistance": {
                     "Category": "Appearance",
                     "MemberType": "Property",
                     "Tags": [],
@@ -9249,6 +9305,605 @@
             "Tags": [],
             "Superclass": "Instance",
             "NestedClasses": [
+                "Instance",
+                "FaceControls"
+            ]
+        },
+        "CustomFaceControls": {
+            "Properties": {
+                "CustomControlNames": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "ChinRaiser": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "ChinRaiserUpperLip": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "Corrugator": {
+                    "Category": "Brows",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "EyesLookDown": {
+                    "Category": "Eyes",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "EyesLookLeft": {
+                    "Category": "Eyes",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "EyesLookRight": {
+                    "Category": "Eyes",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "EyesLookUp": {
+                    "Category": "Eyes",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "FlatPucker": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "Funneler": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "JawDrop": {
+                    "Category": "Jaw",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "JawLeft": {
+                    "Category": "Jaw",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "JawRight": {
+                    "Category": "Jaw",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftBrowLowerer": {
+                    "Category": "Brows",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftCheekPuff": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftCheekRaiser": {
+                    "Category": "Eyes",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftDimpler": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftEyeClosed": {
+                    "Category": "Eyes",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftEyeUpperLidRaiser": {
+                    "Category": "Eyes",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftInnerBrowRaiser": {
+                    "Category": "Brows",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftLipCornerDown": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftLipCornerPuller": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftLipStretcher": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftLowerLipDepressor": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftNoseWrinkler": {
+                    "Category": "Brows",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftOuterBrowRaiser": {
+                    "Category": "Brows",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LeftUpperLipRaiser": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LipPresser": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LipsTogether": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LowerLipSuck": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "MouthLeft": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "MouthRight": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "Pucker": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightBrowLowerer": {
+                    "Category": "Brows",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightCheekPuff": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightCheekRaiser": {
+                    "Category": "Eyes",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightDimpler": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightEyeClosed": {
+                    "Category": "Eyes",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightEyeUpperLidRaiser": {
+                    "Category": "Eyes",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightInnerBrowRaiser": {
+                    "Category": "Brows",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightLipCornerDown": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightLipCornerPuller": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightLipStretcher": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightLowerLipDepressor": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightNoseWrinkler": {
+                    "Category": "Brows",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightOuterBrowRaiser": {
+                    "Category": "Brows",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RightUpperLipRaiser": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "TongueDown": {
+                    "Category": "Tongue",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "TongueOut": {
+                    "Category": "Tongue",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "TongueUp": {
+                    "Category": "Tongue",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "UpperLipSuck": {
+                    "Category": "Mouth",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "Archivable": {
+                    "Category": "Behavior",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "Name": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "Sandboxed": {
+                    "Category": "Permissions",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                }
+            },
+            "Tags": [],
+            "Superclass": "FaceControls",
+            "NestedClasses": [
+                "FaceControls",
                 "Instance"
             ]
         },
@@ -9912,6 +10567,15 @@
         },
         "Folder": {
             "Properties": {
+                "ExplorerIconContent": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
                 "IconTint": {
                     "Category": "Appearance",
                     "MemberType": "Property",
@@ -9960,6 +10624,15 @@
         },
         "GeneratedFolder": {
             "Properties": {
+                "ExplorerIconContent": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
                 "IconTint": {
                     "Category": "Appearance",
                     "MemberType": "Property",
@@ -13969,6 +14642,15 @@
                         "Name": "Font"
                     }
                 },
+                "ShowAvatars": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
                 "UseDefaultFont": {
                     "Category": "Appearance",
                     "MemberType": "Property",
@@ -15888,6 +16570,15 @@
         },
         "BoxHandleAdornment": {
             "Properties": {
+                "DoubleSided": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
                 "Shading": {
                     "Category": "Data",
                     "MemberType": "Property",
@@ -16020,6 +16711,15 @@
         },
         "ConeHandleAdornment": {
             "Properties": {
+                "DoubleSided": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
                 "Height": {
                     "Category": "Data",
                     "MemberType": "Property",
@@ -16179,6 +16879,15 @@
                         "Name": "Float32"
                     }
                 },
+                "DoubleSided": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
                 "Height": {
                     "Category": "Data",
                     "MemberType": "Property",
@@ -16329,6 +17038,15 @@
         },
         "ImageHandleAdornment": {
             "Properties": {
+                "DoubleSided": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
                 "Image": {
                     "Category": "Data",
                     "MemberType": "Property",
@@ -16602,6 +17320,15 @@
         },
         "PyramidHandleAdornment": {
             "Properties": {
+                "DoubleSided": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
                 "Height": {
                     "Category": "Data",
                     "MemberType": "Property",
@@ -16752,6 +17479,15 @@
         },
         "SphereHandleAdornment": {
             "Properties": {
+                "DoubleSided": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
                 "Radius": {
                     "Category": "Data",
                     "MemberType": "Property",
@@ -20860,6 +21596,243 @@
                 "Instance"
             ]
         },
+        "NavigationGenerator": {
+            "Properties": {
+                "CFrame": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "CFrame"
+                    }
+                },
+                "Enabled": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "GenerationScope": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "NavigationGenerationScope"
+                    }
+                },
+                "Position": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Vector3"
+                    }
+                },
+                "Radius": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Int32"
+                    }
+                },
+                "WorldCFrame": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "CFrame"
+                    }
+                },
+                "WorldPosition": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Vector3"
+                    }
+                },
+                "Archivable": {
+                    "Category": "Behavior",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "Name": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "Sandboxed": {
+                    "Category": "Permissions",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                }
+            },
+            "Tags": [],
+            "Superclass": "Instance",
+            "NestedClasses": [
+                "Instance"
+            ]
+        },
+        "NavigationLink": {
+            "Properties": {
+                "Bidirectional": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "Label": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "TraversalType": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "Archivable": {
+                    "Category": "Behavior",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "Name": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "Sandboxed": {
+                    "Category": "Permissions",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                }
+            },
+            "Tags": [],
+            "Superclass": "Instance",
+            "NestedClasses": [
+                "Instance"
+            ]
+        },
+        "NavigationModifier": {
+            "Properties": {
+                "ClearanceScale": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "Label": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "Mode": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "NavigationModifierMode"
+                    }
+                },
+                "Archivable": {
+                    "Category": "Behavior",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "Name": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "Sandboxed": {
+                    "Category": "Permissions",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                }
+            },
+            "Tags": [],
+            "Superclass": "Instance",
+            "NestedClasses": [
+                "Instance"
+            ]
+        },
         "NoCollisionConstraint": {
             "Properties": {
                 "Enabled": {
@@ -23939,6 +24912,15 @@
         },
         "Model": {
             "Properties": {
+                "ExplorerIconContent": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
                 "LevelOfDetail": {
                     "Category": "Appearance",
                     "MemberType": "Property",
@@ -24044,6 +25026,15 @@
         },
         "Actor": {
             "Properties": {
+                "ExplorerIconContent": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
                 "LevelOfDetail": {
                     "Category": "Appearance",
                     "MemberType": "Property",
@@ -24221,6 +25212,15 @@
                         "Name": "ContentId"
                     }
                 },
+                "ExplorerIconContent": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
                 "LevelOfDetail": {
                     "Category": "Appearance",
                     "MemberType": "Property",
@@ -24336,6 +25336,15 @@
                         "Name": "Vector3"
                     }
                 },
+                "ExplorerIconContent": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
                 "LevelOfDetail": {
                     "Category": "Appearance",
                     "MemberType": "Property",
@@ -24448,6 +25457,15 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "Bool"
+                    }
+                },
+                "ExplorerIconContent": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
                     }
                 },
                 "LevelOfDetail": {
@@ -24565,6 +25583,24 @@
                         "Name": "Vector3"
                     }
                 },
+                "AlphaErosion": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "BaseWarpStrength": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
                 "Brightness": {
                     "Category": "Appearance",
                     "MemberType": "Property",
@@ -24581,6 +25617,87 @@
                     "ValueType": {
                         "Category": "DataType",
                         "Name": "ColorSequence"
+                    }
+                },
+                "DetailContent": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
+                "DetailEnabled": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "DetailRotSpeed": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "DetailRotation": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "DetailScrollSpeedX": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "DetailScrollSpeedY": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "DetailSize": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "DetailSquash": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "DetailWarpStrength": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
                     }
                 },
                 "Drag": {
@@ -24871,6 +25988,78 @@
                         "Name": "Float32"
                     }
                 },
+                "WarpContent": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
+                "WarpEnabled": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "WarpRotSpeed": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "WarpRotation": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "WarpScrollSpeedX": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "WarpScrollSpeedY": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "WarpSize": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "WarpSquash": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
                 "WindAffectsDrag": {
                     "Category": "Particles",
                     "MemberType": "Property",
@@ -24887,6 +26076,532 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "Float32"
+                    }
+                },
+                "Archivable": {
+                    "Category": "Behavior",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "Name": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
+                    }
+                },
+                "Sandboxed": {
+                    "Category": "Permissions",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotReplicated"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                }
+            },
+            "Tags": [],
+            "Superclass": "Instance",
+            "NestedClasses": [
+                "Instance"
+            ]
+        },
+        "ParticleEmitter2D": {
+            "Properties": {
+                "Acceleration": {
+                    "Category": "Motion",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Vector2"
+                    }
+                },
+                "AlphaErosion": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "BaseWarpStrength": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "Blend": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "Brightness": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "Color": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "ColorSequence"
+                    }
+                },
+                "DetailContent": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
+                "DetailEnabled": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "DetailRotSpeed": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "DetailRotation": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "DetailScrollSpeedX": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "DetailScrollSpeedY": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "DetailSize": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "DetailSquash": {
+                    "Category": "EmitterDetail",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "DetailWarpStrength": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "Drag": {
+                    "Category": "Motion",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "EmissionAngle": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "EmissionMode": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "ParticleEmitter2DEmissionMode"
+                    }
+                },
+                "EmissionOffset": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Vector2"
+                    }
+                },
+                "EmissionSpread": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Vector2"
+                    }
+                },
+                "Enabled": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "FlipbookBlendFrames": {
+                    "Category": "Flipbook",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "FlipbookFramerate": {
+                    "Category": "Flipbook",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "FlipbookLayout": {
+                    "Category": "Flipbook",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "ParticleFlipbookLayout"
+                    }
+                },
+                "FlipbookMode": {
+                    "Category": "Flipbook",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "ParticleFlipbookMode"
+                    }
+                },
+                "FlipbookSizeX": {
+                    "Category": "Flipbook",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Int32"
+                    }
+                },
+                "FlipbookSizeY": {
+                    "Category": "Flipbook",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Int32"
+                    }
+                },
+                "FlipbookStartRandom": {
+                    "Category": "Flipbook",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "Lifetime": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "LightInfluence": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "LockedToParent": {
+                    "Category": "Particles",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "Rate": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "RotSpeed": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "Rotation": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "Size": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "Speed": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "SpreadAngle": {
+                    "Category": "Emission",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "Squash": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "TextureContent": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
+                "TimeScale": {
+                    "Category": "Particles",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
+                "Transparency": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "WarpContent": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
+                "WarpEnabled": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
+                "WarpRotSpeed": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "WarpRotation": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberRange"
+                    }
+                },
+                "WarpScrollSpeedX": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "WarpScrollSpeedY": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "WarpSize": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "WarpSquash": {
+                    "Category": "EmitterWarp",
+                    "MemberType": "Property",
+                    "Tags": [
+                        "NotBrowsable"
+                    ],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "NumberSequence"
+                    }
+                },
+                "ZIndex": {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Int32"
                     }
                 },
                 "Archivable": {
@@ -25330,6 +27045,24 @@
                         "Name": "Float32"
                     }
                 },
+                "ColorLutContent": {
+                    "Category": "State",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Content"
+                    }
+                },
+                "ColorLutIntensity": {
+                    "Category": "State",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Float32"
+                    }
+                },
                 "Contrast": {
                     "Category": "State",
                     "MemberType": "Property",
@@ -25637,6 +27370,15 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "Bool"
+                    }
+                },
+                "CollisionGroup": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "String"
                     }
                 },
                 "Enabled": {
@@ -26167,7 +27909,7 @@
                     }
                 },
                 "SensedMaterial": {
-                    "Category": "Data",
+                    "Category": "Output",
                     "MemberType": "Property",
                     "Tags": [],
                     "ValueType": {
@@ -28250,6 +29992,15 @@
         },
         "TeleportOptions": {
             "Properties": {
+                "ForcePublicServer": {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
                 "ReservedServerId": {
                     "Category": "Data",
                     "MemberType": "Property",
@@ -28371,6 +30122,15 @@
                         "Name": "Bool"
                     }
                 },
+                "DeliverMessage": {
+                    "Category": "Behavior",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "Bool"
+                    }
+                },
                 "Enabled": {
                     "Category": "Behavior",
                     "MemberType": "Property",
@@ -28378,6 +30138,15 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "Bool"
+                    }
+                },
+                "MatchMode": {
+                    "Category": "Behavior",
+                    "MemberType": "Property",
+                    "Tags": [],
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "TextChatCommandMatchMode"
                     }
                 },
                 "PrimaryAlias": {
@@ -31132,6 +32901,11 @@
             "Eyebrow": 18,
             "Eyelash": 19
         },
+        "AccountLinkAvailability": {
+            "Available": 0,
+            "DeviceIneligible": 1,
+            "PlayerIneligible": 2
+        },
         "ActionOnAutoResumeSync": {
             "DontResume": 0,
             "KeepStudio": 1,
@@ -31348,6 +33122,7 @@
             "SpeedNode": 12,
             "SubtractNode": 13,
             "OneShotNode": 14,
+            "CompositeNode": 15,
             "StateMachineNode": 16
         },
         "AnimationNodeWaitFor": {
@@ -31425,7 +33200,9 @@
             "GamePageLoaded": 8,
             "HomePageLoaded": 9,
             "AvatarEditorPageLoaded": 10,
-            "HomePageInteractive": 11
+            "HomePageInteractive": 11,
+            "TapCampaignPageTab": 12,
+            "CampaignPageLoaded": 13
         },
         "AppShellFeature": {
             "None": 0,
@@ -31538,7 +33315,9 @@
             "EyeMakeup": 90,
             "AvatarBackground": 92,
             "TextDocument": 93,
-            "AnimatedImage": 95
+            "AnimatedImage": 95,
+            "ComputeFunction": 96,
+            "SpawnEffect": 97
         },
         "AssetTypeVerification": {
             "Default": 1,
@@ -31662,7 +33441,8 @@
             "FaceMakeup": 88,
             "LipMakeup": 89,
             "EyeMakeup": 90,
-            "AvatarBackground": 92
+            "AvatarBackground": 92,
+            "SpawnEffect": 97
         },
         "AvatarChatServiceFeature": {
             "None": 0,
@@ -31682,6 +33462,10 @@
             "Chat": 1,
             "Emote": 2,
             "InspectMenu": 3
+        },
+        "AvatarEffectType": {
+            "None": 0,
+            "Spawn": 1
         },
         "AvatarGenerationError": {
             "None": 0,
@@ -31738,10 +33522,7 @@
         "AvatarSettingsCustomAccessoryMode": {},
         "AvatarSettingsCustomBodyType": {},
         "AvatarSettingsCustomClothingMode": {},
-        "AvatarSettingsHitAndTouchDetectionMode": {
-            "UseParts": 0,
-            "UseCollider": 1
-        },
+        "AvatarSettingsHitAndTouchDetectionMode": {},
         "AvatarSettingsJumpMode": {
             "JumpHeight": 0,
             "JumpPower": 1
@@ -31750,6 +33531,11 @@
         "AvatarSettingsScaleMode": {
             "PlayerChoice": 0,
             "CustomScale": 1
+        },
+        "AvatarSettingsTouchAndQueryDetectionMode": {
+            "UseParts": 0,
+            "UseCollider": 1,
+            "UseHitbox": 2
         },
         "AvatarThumbnailCustomizationType": {
             "Closeup": 1,
@@ -31870,6 +33656,11 @@
         "CameraPanMode": {
             "Classic": 0,
             "EdgeBump": 1
+        },
+        "CameraRotateCursorLock": {
+            "Never": 0,
+            "FpsOnly": 1,
+            "BothModes": 2
         },
         "CameraSpeedAdjustBinding": {
             "None": 0,
@@ -32172,6 +33963,7 @@
             "DisconnectPrivateServerKickout": 286,
             "DisconnectModeratedGame": 287,
             "ServerShutdown": 288,
+            "ServerOutOfMemory": 289,
             "ReplicatorTimeout": 290,
             "PlayerRemoved": 291,
             "DisconnectOutOfMemoryKeepPlayingLeave": 292,
@@ -32246,6 +34038,18 @@
         "ConnectionState": {
             "Connected": 0,
             "Disconnected": 1
+        },
+        "ContentExportFormat": {
+            "Gltf": 0,
+            "Obj": 1
+        },
+        "ContentExportIssue": {
+            "PermissionNotGranted": 0,
+            "GeometryUnavailable": 1,
+            "TextureUnavailable": 2,
+            "BonesCollapsed": 3,
+            "SkinningUnavailable": 4,
+            "InvalidSkinningData": 5
         },
         "ContentSourceType": {
             "None": 0,
@@ -32524,8 +34328,10 @@
             "Inverse": 4
         },
         "DomainType": {
-            "EXPERIENCE": 1,
-            "OAUTH": 3
+            "Experience": 1,
+            "Group": 2,
+            "OAuth": 3,
+            "Global": 4
         },
         "DominantAxis": {
             "Width": 0,
@@ -32615,7 +34421,8 @@
         "EngineFolder": {
             "Screenshots": 0,
             "Videos": 1,
-            "Logs": 2
+            "Logs": 2,
+            "ClientSettings": 3
         },
         "EnviromentalPhysicsThrottle": {
             "DefaultAuto": 0,
@@ -32643,6 +34450,12 @@
             "Moderated": 2,
             "Unpublished": 3,
             "Unknown": 4
+        },
+        "ExperienceRatingResult": {
+            "Completed": 1,
+            "Dismissed": 2,
+            "NotAllowed": 3,
+            "Failed": 4
         },
         "ExperienceStateCaptureSelectionMode": {
             "Default": 0,
@@ -32817,6 +34630,11 @@
         "FluidForces": {
             "Default": 0,
             "Experimental": 1
+        },
+        "FollowTwistBoneAxisMode": {
+            "Local": 0,
+            "Follower": 1,
+            "StartToEndBone": 2
         },
         "Font": {
             "Legacy": 0,
@@ -33001,6 +34819,30 @@
             "R15": 1,
             "PlayerChoice": 2
         },
+        "GameDownloadPhase": {
+            "FetchingManifest": 0,
+            "CheckingGuards": 1,
+            "Downloading": 2
+        },
+        "GameDownloadResult": {
+            "Success": 0,
+            "ManifestUnavailable": 1,
+            "NotEnoughSpace": 2,
+            "NotOnWiFi": 3,
+            "NetworkMetered": 4,
+            "LowPowerMode": 5,
+            "Moderated": 6,
+            "NetworkError": 7,
+            "Cancelled": 8
+        },
+        "GameDownloadStartResult": {
+            "Started": 0,
+            "AlreadyDownloading": 1,
+            "GameDownloadInProgress": 2,
+            "NotOnWiFi": 3,
+            "NetworkMetered": 4,
+            "LowPowerMode": 5
+        },
         "GamepadType": {
             "Unknown": 0,
             "PS4": 1,
@@ -33042,6 +34884,15 @@
             "Joined": 1,
             "JoinRequestPending": 2,
             "AlreadyMember": 3
+        },
+        "GuiNavigationDirection": {
+            "None": 0,
+            "Up": 1,
+            "Down": 2,
+            "Left": 3,
+            "Right": 4,
+            "Forward": 5,
+            "Backward": 6
         },
         "GuiState": {
             "Idle": 0,
@@ -33213,7 +35064,14 @@
             "Multiply": 4,
             "AlphaBlend": 5,
             "NormalMapBlend": 6,
-            "Subtract": 7
+            "Subtract": 7,
+            "Darken": 8,
+            "Lighten": 9,
+            "Screen": 10,
+            "Overlay": 11,
+            "SoftLight": 12,
+            "HardLight": 13,
+            "Difference": 14
         },
         "InOut": {
             "Edge": 0,
@@ -33239,7 +35097,8 @@
             "Direction1D": 1,
             "Direction2D": 2,
             "Direction3D": 3,
-            "ViewportPosition": 4
+            "ViewportPosition": 4,
+            "CFrame": 5
         },
         "InputBindingType": {
             "Automatic": 0,
@@ -33270,7 +35129,8 @@
             "Default": 0,
             "WatchPage": 1,
             "HomeCarousel": 2,
-            "FeatureTileAd": 3
+            "FeatureTileAd": 3,
+            "InterstitialAd": 4
         },
         "InterpolationThrottlingMode": {
             "Default": 0,
@@ -33481,7 +35341,16 @@
             "ButtonUp": 1053,
             "ButtonDown": 1054,
             "ButtonLeft": 1055,
-            "ButtonRight": 1056
+            "ButtonRight": 1056,
+            "RotationRate": 1061,
+            "PitchRate": 1062,
+            "YawRate": 1063,
+            "RollRate": 1064,
+            "LinearAcceleration": 1070,
+            "Gravity": 1075,
+            "PitchTilt": 1080,
+            "RollTilt": 1081,
+            "SpatialOrientation": 1082
         },
         "KeyCodeStringFormat": {
             "Default": 0,
@@ -33524,6 +35393,10 @@
             "Star": 16,
             "DoubleStar": 17,
             "ReservedSpecial": 18
+        },
+        "LightAttenuationMode": {
+            "Legacy": 0,
+            "Realistic": 1
         },
         "LightingStyle": {
             "Realistic": 0,
@@ -33691,6 +35564,19 @@
             "OutrageousBuildersClub": 3,
             "Premium": 4
         },
+        "MemoryPressure": {
+            "Normal": 0,
+            "Critical": 1,
+            "Severe": 2
+        },
+        "MergeConflictType": {
+            "DivergedProperty": 0,
+            "RemovedModifiedInstance": 1,
+            "Cycle": 2,
+            "DanglingParent": 3,
+            "DanglingReference": 4,
+            "PropertyConsistency": 5
+        },
         "MergeResolution": {
             "None": 0,
             "UseSource": 1,
@@ -33700,7 +35586,8 @@
         "MergeStatus": {
             "None": 0,
             "Loading": 1,
-            "Merging": 2
+            "Merging": 2,
+            "Recovering": 3
         },
         "MeshAttribute": {
             "Vertex": 0,
@@ -33790,16 +35677,12 @@
             "NoViolationDetected": 2
         },
         "ModerationResultLabel": {
-            "ChildExploitation": 0,
-            "SuicideSelfInjuryAndHarmfulBehavior": 1,
-            "ThreatsBullyingAndHarassment": 2,
-            "TerrorismAndViolentExtremism": 3,
-            "DiscriminationSlursAndHateSpeech": 4,
-            "RealWorldSensitiveEvents": 5,
-            "ViolentContentAndGore": 6,
-            "RomanticAndSexualContent": 7,
-            "IllegalAndRegulatedGoodsAndActivities": 8,
             "Profanity": 9,
+            "HighSeverity": 10,
+            "Bullying": 11,
+            "Discrimination": 12,
+            "Violence": 13,
+            "RomanticOrSexual": 14,
             "Other": 100
         },
         "ModerationStatus": {
@@ -33835,6 +35718,30 @@
             "NoOcclusion": 0,
             "EnemyOcclusion": 1,
             "OccludeAll": 2
+        },
+        "NavigationGenerationScope": {
+            "All": 0,
+            "Include": 1,
+            "Agent": 2
+        },
+        "NavigationModifierMode": {
+            "Obstacle": 0,
+            "Ignored": 1,
+            "Excluded": 2
+        },
+        "NavigationPathFollowerStatus": {
+            "Ready": 0,
+            "Waiting": 1,
+            "TraversingPath": 2,
+            "TraversingLink": 3,
+            "Arrived": 4,
+            "Failed": 5
+        },
+        "NavigationPathStatus": {
+            "Complete": 0,
+            "Partial": 1,
+            "InvalidStart": 2,
+            "Canceled": 3
         },
         "NegateOperationHiddenHistory": {
             "None": 0,
@@ -34092,17 +35999,6 @@
             "Team": 1,
             "Whisper": 2
         },
-        "PlayerDataErrorState": {
-            "LoadFailed": 0,
-            "FlushFailed": 1,
-            "ReleaseFailed": 2,
-            "None": 3
-        },
-        "PlayerDataLoadFailureBehavior": {
-            "Failure": 0,
-            "FallbackToDefault": 1,
-            "Kick": 2
-        },
         "PlayerDeviceTrustDecision": {
             "Accept": 0,
             "Reject": 1
@@ -34130,6 +36026,10 @@
             "Unknown": 0,
             "Active": 1,
             "OtherPayer": 2
+        },
+        "PlayerPresence": {
+            "Loading": 0,
+            "Connected": 1
         },
         "PluginConnectionTargetType": {
             "Edit": 0,
@@ -34211,6 +36111,14 @@
         "ProjectionType": {
             "Perspective": 0,
             "Orthographic": 1
+        },
+        "PromptAccountLinkResult": {
+            "ExternalFlowStarted": 0,
+            "InExperienceFlowClosed": 1,
+            "DeviceIneligible": 2,
+            "PlayerIneligible": 3,
+            "ExperienceIneligible": 4,
+            "Failed": 5
         },
         "PromptCreateAssetResult": {
             "Success": 1,
@@ -34297,7 +36205,6 @@
             "Custom": 1
         },
         "PurchaseOption": {
-            "TimedOption": 1,
             "Permanent": 2
         },
         "QualityLevel": {
@@ -34611,8 +36518,7 @@
         "SalesTypeFilter": {
             "All": 1,
             "Collectibles": 2,
-            "Premium": 3,
-            "TimedOptions": 4
+            "Premium": 3
         },
         "SandboxedInstanceMode": {
             "Default": 0,
@@ -34830,6 +36736,13 @@
             "RelativeXX": 1,
             "RelativeYY": 2
         },
+        "SlimEligibilityProblemType": {
+            "Unknown": 0,
+            "PartNotAnchored": 1,
+            "HasHumanoid": 2,
+            "CsgMissingAssetId": 3,
+            "AncestorIsSlimEnabled": 4
+        },
         "SlimTintMode": {
             "None": 0,
             "LevelOfDetail": 1,
@@ -34922,6 +36835,11 @@
             "Copy": 61,
             "Cut": 62,
             "Paste": 63
+        },
+        "StudioCameraMode": {
+            "Adaptive": 0,
+            "FirstPerson": 1,
+            "Orbit": 2
         },
         "StudioCaptureBufferStatus": {
             "NotStarted": 0,
@@ -35205,6 +37123,11 @@
             "Down": 3,
             "None": 4
         },
+        "SyncConflictResolution": {
+            "Abort": 0,
+            "KeepStudio": 1,
+            "KeepDisk": 2
+        },
         "SystemThemeValue": {
             "error": 0,
             "light": 1,
@@ -35327,7 +37250,9 @@
             "Pass": 0,
             "Fail": 1,
             "TimedOut": 2,
-            "Skipped": 3
+            "Skipped": 3,
+            "Cancelled": 4,
+            "Unsupported": 5
         },
         "TestRunStatus": {
             "Pass": 0,
@@ -35338,6 +37263,11 @@
         "TextChannelDisplayMode": {
             "AllTextChannels": 0,
             "DefaultTextChannels": 1
+        },
+        "TextChatCommandMatchMode": {
+            "StartsWith": 0,
+            "Exact": 1,
+            "WholeWord": 2
         },
         "TextChatMessageStatus": {
             "Unknown": 1,
@@ -35370,7 +37300,8 @@
             "Username": 7,
             "OneTimePassword": 8,
             "NewPassword": 9,
-            "NewPasswordShown": 10
+            "NewPasswordShown": 10,
+            "AlphanumericCode": 11
         },
         "TextTruncate": {
             "None": 0,
@@ -35581,6 +37512,11 @@
             "Shrink": 2,
             "Fill": 3,
             "Custom": 4
+        },
+        "UIInteractionMode": {
+            "AllowUserChoice": 0,
+            "FocusSelection": 1,
+            "VirtualCursor": 2
         },
         "UITheme": {},
         "UiMessageType": {
@@ -35806,6 +37742,10 @@
             "Disabled": 1,
             "Enabled": 2
         },
+        "VirtualFileAccessMode": {
+            "Read": 0,
+            "ReadWrite": 1
+        },
         "VirtualInputMode": {
             "None": 0,
             "Recording": 1,
@@ -35905,6 +37845,13 @@
             "Turbulence": 0,
             "Whistle": 1,
             "Foliage": 2
+        },
+        "WindowFullscreenMethod": {
+            "OsWindowControl": 0,
+            "KeyboardShortcut": 1,
+            "InGameMenu": 2,
+            "TitleBar": 3,
+            "Programmatic": 4
         },
         "WindowState": {
             "Normal": 0,
